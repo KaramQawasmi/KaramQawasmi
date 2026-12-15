@@ -10,15 +10,13 @@ Computer Science student at the **Hebrew University of Jerusalem** (GPA 88), int
 
 | Project | What it does | Built with |
 |---|---|---|
-| **Stereo Mosaicing** | Turns a moving-camera video into panoramas with a 3D effect, using optical flow | Python, OpenCV |
-| **Stable Diffusion: Personalization and Forensics** | Teaches a diffusion model a new subject with LoRA, and detects which images a model was trained on | PyTorch, Diffusers |
-| **Pyramid Blending** | Blends images seamlessly with Laplacian pyramids written from scratch | NumPy |
-| **Audio Watermarking** | Hides near-inaudible tones in audio, then finds and classifies them | librosa, SciPy |
-| **Scene Cut Detection** | Finds scene changes in video by comparing histograms | NumPy |
+| [**Stereo Mosaicing**](https://github.com/KaramQawasmi/stereo-mosaicing) | Turns a moving-camera video into panoramas with a 3D effect, using optical flow | Python, OpenCV |
+| [**Stable Diffusion: Personalization and Forensics**](https://github.com/KaramQawasmi/stable-diffusion-personalization) | Teaches a diffusion model a new subject with LoRA, and detects which images a model was trained on | PyTorch, Diffusers |
+| [**Pyramid Blending**](https://github.com/KaramQawasmi/pyramid-blending) | Blends images seamlessly with Laplacian pyramids written from scratch | NumPy |
+| [**Audio Watermarking**](https://github.com/KaramQawasmi/audio-watermarking) | Hides near-inaudible tones in audio, then finds and classifies them | librosa, SciPy |
+| [**Scene Cut Detection**](https://github.com/KaramQawasmi/scene-cut-detection) | Finds scene changes in video by comparing histograms | NumPy |
 
 🏆 **1st place** in the Convex Optimization course competition, for an optimizer combining AdaGrad and Lion.
-
-*These started as university coursework, so the code is private for now. I'm happy to talk through any of them.*
 
 ## Skills
 
