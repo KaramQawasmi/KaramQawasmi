@@ -32,8 +32,3 @@ Computer Science student at the **Hebrew University of Jerusalem** (GPA 88), int
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-
-## GitHub activity
-
-![Karam's GitHub stats](https://github-readme-stats.vercel.app/api?username=KaramQawasmi&show_icons=true&hide_rank=true&theme=transparent)
-![Karam's most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KaramQawasmi&layout=compact&theme=transparent)
