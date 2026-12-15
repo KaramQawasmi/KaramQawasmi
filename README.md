@@ -16,7 +16,7 @@ Computer Science student at the **Hebrew University of Jerusalem** (GPA 88), int
 | [**Audio Watermarking**](https://github.com/KaramQawasmi/audio-watermarking) | Hides near-inaudible tones in audio, then finds and classifies them | librosa, SciPy |
 | [**Scene Cut Detection**](https://github.com/KaramQawasmi/scene-cut-detection) | Finds scene changes in video by comparing histograms | NumPy |
 
-🏆 **1st place** in the Convex Optimization course competition, for an optimizer combining AdaGrad and Lion.
+
 
 ## Skills
 
