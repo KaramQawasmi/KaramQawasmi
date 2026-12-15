@@ -2,7 +2,7 @@
 
 Computer Science student at the **Hebrew University of Jerusalem** (GPA 88), interested in **machine learning and computer vision**, with a solid base in systems and software.
 
-🔎 **I'm looking for a student position in ML, computer vision or software engineering.**
+🔎 **I'm looking for a student position in ML.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/karam-qawasmi-394ab734b)
 
